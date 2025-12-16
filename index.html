@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand" href="#">Graphics Designer</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#works">Works</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#services">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-dark" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>I'm <span class="highlight">Afendi Mohammed</span></h1>
+            <p>A 3rd-year Computer Science student with a passion for graphic design, blending technical expertise with creative visual solutions to build impactful digital experiences.</p>
+            <a href="#works" class="btn btn-lg text-white" style="background: var(--gradient); border: none; padding: 12px 30px; border-radius: 50px;">View My Work</a>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6">
+                    <img src="images/photo_2025-09-02_02-50-33.jpg" alt="About Me" class="img-fluid about-img">
+                 </div>
+                <div class="col-lg-6">                   
+                        <h2>About Me</h2>
+                        <p>I'm,a 3rd year Computer Science student dedicated to mastering web development principles. 
+                My academic journey has given me strong web design skills and understanding of core CS concepts.and I craft brand identities, posters, and digital visuals that help businesses & creators stand out. Available for freelance projects & collaborations</p>
+                                               
+                        <ul class="skills-list">
+                            <li><i class="fas fa-check-circle"></i> <strong>Design Tools:</strong> Adobe Creative Suite, Figma, Adobe Photoshop, Illustration</li>
+                            <li><i class="fas fa-check-circle"></i> <strong>Web Technologies:</strong> HTML, CSS, Bootstrap,</li>
+      
+                        </ul>
+                
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Works Section -->
+    <section id="works" class="works-section">
+        <div class="container">
+            <h2 class="section-title">Graphic Design Works</h2>
+            <div class="row">
+                <!-- Work 1: Poster -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card">
+                        <div class="card" class="img-container">
+                            <img src="images/furniture.png" class="design-card-img poster-img" alt="Poster Design">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge rounded-pill mb-2">Poster Design</span>
+                            <h5 class="card-title">"Poster</h5>
+                            <span class="design-type">Sale Promotion Poster</span>
+                            <p class="card-text">A vibrant poster design promoting a 50% off sale with bold typography and striking visual hierarchy to capture attention.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Work 2: Banner -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card">
+                        <div class="card-img-container">
+                            <img src="images/Untitled-2.png" class="design-card-img banner-img" alt="Restaurant Banner">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge rounded-pill mb-2">Banner Design</span>
+                            <h5 class="card-title">Banner</h5>
+                            <span class="design-type">Promotional Banner</span>
+                            <p class="card-text">Restaurant promotion banner featuring 50% discount offer with clear call-to-action and social media integration.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Work 3: Logo -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card">
+                        <div class="card-img-container">
+                            <img src="images/Asset 2mdpi.png" class="design-card-img logo-img" alt="Logo Design">
+
+                      </div>
+                        <div class="card-body">
+                            <span class="badge rounded-pill mb-2">Logo Design</span>
+                            <h5 class="card-title">Logo Concept</h5>
+                            <span class="design-type">Brand Identity</span>
+                            <p class="card-text">Minimalist logo design with emotional resonance, using clean typography and subtle design elements.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Work 4: Banner -->
+                <div class="col-md-6 col-lg-3 mb-4">
+                    <div class="card">
+                        <div class="card-img-containers">
+                            <img src="IMAGES/RRR.png" class="designs-card-img banner-img" alt="Shop Banner">
+                        </div>
+                        <div class="card-body">
+                            <span class="badge rounded-pill mb-2">Banner Design</span>
+                            <h5 class="card-title">Shop Now Banner</h5>
+                            <span class="design-type">Banner</span>
+                            <p class="card-text">promotion banner featuring 50% discount offer with clear call-to-action and social media integration</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services-section">
+        <div class="container">
+            <h2 class="section-title">My Services</h2>
+            <div class="row">
+                <!-- Service 1 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-palette"></i>
+                        </div>
+                        <h3>Graphic Design</h3>
+                        <p>Logo design, branding, print materials, and digital graphics that communicate your message effectively with visual appeal.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-laptop-code"></i>
+                        </div>
+                        <h3>Web Development</h3>
+
+                   <p>Responsive website development using modern technologies with a focus on clean code and user experience.</p>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="col-lg-4 col-md-6">
+                    <div class="service-box">
+                        <div class="service-icon">
+                            <i class="fas fa-mobile-alt"></i>
+                        </div>
+                        <h3>branding Identity</h3>
+                        <p>The identity features a dynamic logo representing neural connections and data flow, with a color palette of deep blues and electric purples that convey both trust and innovation</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="contact-info">
+                        <!-- Contact Item 1 -->
+                        <div class="contact-item justify-content-center">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Email</h4>
+                                <p>afendimohammed288@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                </div>
+        </div>
+                        
+                        <!-- Contact Item 2 -->
+                        <div class="contact-item justify-content-center">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Phone</h4>
+                                <p>+2519 06 150 962</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Contact Item 3 -->
+                        <div class="contact-item justify-content-center">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-details">
+                                <h4>Location</h4>
+                                <p> Harar, Zebida Building on first floor</p>
+                            </div>
+                        </div>
+                    
+                    
+                    <!-- Social Links -->
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-github"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                
+            
+        
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>Computer Science Student & Graphic Designer</p>
+            <p class="mb-0">Designed with HTML, CSS, and Bootstrap</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS (optional for toggler) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
